@@ -11,7 +11,6 @@ Software engineer with production experience in Python, React and SQL, specializ
 - **Ergonomics platform**: architected and built an AI platform that scores worker posture from video. Live at 150+ workstations, designed for 500+ across 3 assembly plants. YOLO26, MotionBERT, XGBoost, custom gait analysis, FastAPI, PostgreSQL, React.
 - **Manufacturing bill of materials (MBOM)**: rewrote the legacy VBA in Python, with SCD Type 2 history for up to 300,000 records per load. Built a React web app with optimized SQL that cut engineering change report time from ~8 min to ~300 ms.
 - **Mixed reality inspection**: engineered a Unity app for Meta Quest 3 that superimposes CAD weld points onto car bodies with ≤5 mm alignment error, detects welds with in-app YOLO26 and quantifies positional deviation.
-- **Delivery**: GitLab CI/CD, Docker and OpenTofu on self-hosted Proxmox VE servers.
 
 **Singapore International Foundation** - Frontend Web Developer, Contract (Nov 2023 – Dec 2023)
 
