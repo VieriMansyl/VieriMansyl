@@ -28,7 +28,7 @@ Software engineer with production experience in Python, React and SQL, specializ
 - **Backend** - FastAPI, Celery, Express, ASP.NET Core
 - **Data** - PostgreSQL, MySQL, MongoDB, Redis, RustFS
 - **Infrastructure** - Docker, GitLab CI/CD, OpenTofu, Proxmox VE, Git
-- **Vision & XR** - YOLO, MotionBERT, XGBoost, ONNX, Open3D, Unity AR, Meta XR
+- **Vision & XR** - YOLO, ONNX, Open3D, Unity, Meta XR
 - **Spoken Languages** - English (advanced), Japanese (N3 level), Chinese (beginner), Indonesian (native)
 
 ---
